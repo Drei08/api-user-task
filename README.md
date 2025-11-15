@@ -1,4 +1,4 @@
-# 🚀 TASKLIST API 🚀
+# TASKLIST API
 
 Uma **API RESTful** desenvolvida com **Node.js** e **Express**, que permite o **cadastro de usuários** e o **gerenciamento de tarefas (tasks)**.
 Utiliza **Sequelize** com **PostgreSQL** como banco de dados, autenticação via **JWT**, e **Yup** para validação dos dados.
